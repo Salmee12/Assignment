@@ -1,0 +1,6 @@
+
+class Role {
+  void displayRole() {
+
+  }
+}
